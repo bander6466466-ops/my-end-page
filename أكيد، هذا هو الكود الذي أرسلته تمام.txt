@@ -1,0 +1,81 @@
+أكيد، هذا هو الكود الذي أرسلته تمامًا كما هو:
+
+```html
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>End</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle, #000000, #111);
+    color: white;
+    font-family: Arial;
+    text-align: center;
+    overflow: hidden;
+}
+
+.container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation: fadeIn 2s ease-in-out;
+}
+
+h1 {
+    font-size: 60px;
+    color: red;
+    text-shadow: 0 0 20px red;
+}
+
+p {
+    font-size: 22px;
+    color: #ccc;
+}
+
+img {
+    width: 300px;
+    border-radius: 15px;
+    margin-top: 20px;
+    box-shadow: 0 0 20px red;
+}
+
+/* تأثير دخول */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translate(-50%, -60%);}
+    to {opacity: 1; transform: translate(-50%, -50%);}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+    <h1>END</h1>
+    <p>ابو الميش يوصل تحياته 🔥</p>
+
+    <!-- الصورة GIF -->
+    <img src="https://64.media.tumblr.com/3f871f2e1e8aa661aa070ec9efd063d8/tumblr_o5trjeMVpn1uyawcho1_1280.gif" alt="GIF">
+
+    <!-- الموسيقى -->
+    <audio autoplay loop id="music">
+        <source src="https://archive.org/stream/short_test_sounds/Short-Time%20Silence%20-%2010sec.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- تفعيل الصوت بعد الضغط -->
+    <script>
+    document.body.addEventListener('click', () => {
+        const audio = document.getElementById('music');
+        audio.play();
+    });
+    </script>
+</div>
+
+</body>
+</html>
+```
